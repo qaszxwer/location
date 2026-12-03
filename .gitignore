@@ -1,0 +1,8 @@
+# Fichiers d'images uploadés (à ne pas committer)
+uploads/*
+!uploads/.htaccess
+!uploads/index.php
+
+# Divers
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Sécurité : interdiction d'exécuter du code dans le dossier d'images.
+<FilesMatch "\.(php|phtml|php\d|phar)$">
+    Require all denied
+</FilesMatch>
+php_flag engine off
